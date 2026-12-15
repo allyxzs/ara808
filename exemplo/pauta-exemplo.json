@@ -1,0 +1,17 @@
+{
+  "programa": "Rádio Quintal",
+  "numero": 42,
+  "titulo": "A horta que virou bairro",
+  "apresentador": "Marina",
+  "descricao": "Como um mutirão de horta comunitária mudou a rua inteira: sementes, conflitos e colheita.",
+  "data": "2026-12-12",
+  "audio_url": "https://exemplo.invalid/radio-quintal/ep42.mp3",
+  "audio_bytes": 28400000,
+  "blocos": [
+    {"titulo": "Abertura", "tipo": "abertura", "duracao_seg": 90, "notas": "Saudação e manchete do episódio."},
+    {"titulo": "A história da horta", "tipo": "quadro", "duracao_seg": 720, "notas": "Da primeira enxada ao mutirão de sábado."},
+    {"titulo": "Entrevista com Dona Cida", "tipo": "entrevista", "duracao_seg": 1080, "notas": "Fundadora da horta; microfone de lapela."},
+    {"titulo": "Recados da comunidade", "tipo": "recados", "duracao_seg": 300, "notas": "Feira de troca de sementes no domingo."},
+    {"titulo": "Fechamento", "tipo": "fechamento", "duracao_seg": 120, "notas": "Créditos e chamada do próximo episódio."}
+  ]
+}
