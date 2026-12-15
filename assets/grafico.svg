@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300">
+<rect width="820" height="300" fill="#17120e"/>
+<text x="40" y="42" font-family="Georgia,serif" font-size="24" fill="#ffe9c4">Rádio Quintal 42 — A horta que virou bairro</text>
+<text x="40" y="68" font-family="monospace" font-size="14" fill="#d8c9a8">linha de blocos da pauta · duração total 38:30 (2310 s)</text>
+<rect x="40" y="110" width="28" height="86" rx="6" fill="#e4572e"/>
+<text x="40" y="104" font-family="monospace" font-size="13" fill="#ffe9c4">00:00</text>
+<text x="40" y="222" font-family="sans-serif" font-size="13" fill="#f3e5c8">Abertura</text>
+<text x="40" y="242" font-family="monospace" font-size="12" fill="#b8a888">abertura · 01:30</text>
+<rect x="68" y="110" width="230" height="86" rx="6" fill="#f2a03d"/>
+<text x="68" y="104" font-family="monospace" font-size="13" fill="#ffe9c4">01:30</text>
+<text x="68" y="222" font-family="sans-serif" font-size="13" fill="#f3e5c8">A história da horta</text>
+<text x="68" y="242" font-family="monospace" font-size="12" fill="#b8a888">quadro · 12:00</text>
+<rect x="299" y="110" width="345" height="86" rx="6" fill="#2e86ab"/>
+<text x="299" y="104" font-family="monospace" font-size="13" fill="#ffe9c4">13:30</text>
+<text x="299" y="222" font-family="sans-serif" font-size="13" fill="#f3e5c8">Entrevista com Dona C…</text>
+<text x="299" y="242" font-family="monospace" font-size="12" fill="#b8a888">entrevista · 18:00</text>
+<rect x="645" y="110" width="96" height="86" rx="6" fill="#5bc0a7"/>
+<text x="645" y="104" font-family="monospace" font-size="13" fill="#ffe9c4">31:30</text>
+<text x="645" y="222" font-family="sans-serif" font-size="13" fill="#f3e5c8">Recados da comunidade</text>
+<text x="645" y="242" font-family="monospace" font-size="12" fill="#b8a888">recados · 05:00</text>
+<rect x="741" y="110" width="38" height="86" rx="6" fill="#8e5ea2"/>
+<text x="741" y="104" font-family="monospace" font-size="13" fill="#ffe9c4">36:30</text>
+<text x="741" y="222" font-family="sans-serif" font-size="13" fill="#f3e5c8">Fechamento</text>
+<text x="741" y="242" font-family="monospace" font-size="12" fill="#b8a888">fechamento · 02:00</text>
+<text x="780" y="104" font-family="monospace" font-size="13" fill="#ffe9c4" text-anchor="end">38:30</text>
+<text x="40" y="282" font-family="monospace" font-size="12" fill="#8a7a5c">ARA 808 · Podcasts — gráfico gerado pelo próprio código (comando grafico)</text>
+</svg>
